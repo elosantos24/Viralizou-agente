@@ -1,58 +1,62 @@
-# Viralizou 🌸
+# 🌸 Viralizou Agente
 
-A Viralizou é uma amiga virtual que explica trends, fofocas e palavras da internet (Instagram, X e TikTok) para idosos, pais, mães e quem não fica o dia todo nas redes. Ela trata a pessoa por "Dona ___" ou "Seu ___", conversa com carinho, faz perguntas para conhecer a pessoa (cantora favorita e outras) e pesquisa na web antes de contar o que está acontecendo agora.
+**Tudo o que acontece de interessante, em um só lugar!**
 
-O app usa Streamlit e a API da Groq.
+## 📌 Sobre o projeto
 
-## Arquivos
+O **Viralizou Agente** é um assistente digital desenvolvido para facilitar o acesso a novidades, notícias, tendências e conteúdos relevantes para o dia a dia.
 
-- `app.py`: telas, visual (capa de revista, flores flutuando) e conversa com a Groq.
-- `prompt.md`: personalidade e regras da Viralizou. Para mudar o jeito dela falar, edite aqui.
-- `.streamlit/config.toml`: tema claro com as cores do app.
+A proposta é reunir informações interessantes em um só lugar, permitindo que o público acompanhe assuntos atuais de maneira simples, prática e organizada.
 
-## Rodar no computador
+Com uma identidade visual moderna, delicada e inspirada em tons de rosa e flores, o projeto busca oferecer uma experiência agradável e acessível.
 
-1. Instale Python 3.12 ou mais novo.
-2. Na pasta do projeto:
+## 🎯 Problema que o projeto resolve
 
-```bash
-python -m venv .venv
-.venv\Scripts\activate
-pip install -r requirements.txt
-copy .env.example .env
-```
+Com a grande quantidade de informações disponíveis na internet, muitas pessoas encontram dificuldades para acompanhar novidades e identificar conteúdos realmente relevantes.
 
-3. Abra o `.env` e coloque sua chave da Groq no lugar de `cole_sua_chave_aqui`. A chave fica em [console.groq.com/keys](https://console.groq.com/keys).
-4. Suba o app:
+O Viralizou Agente busca solucionar esse problema por meio da pesquisa, seleção e organização de informações, facilitando o acesso aos assuntos mais interessantes do momento.
 
-```bash
-streamlit run app.py
-```
+## 👩‍👧 Público-alvo
 
-## GitHub
+O projeto é direcionado principalmente para:
 
-A chave não entra no repositório. O arquivo `.gitignore` deixa o `.env` de fora.
+- **Idosas:** interessadas em notícias, saúde, bem-estar e entretenimento.
+- **Mulheres adultas:** que acompanham tendências, moda, beleza e atualidades.
+- **Mães:** que procuram dicas, receitas, informações sobre família e conteúdos úteis para o cotidiano.
 
-```bash
-git init
-git add .
-git commit -m "Viralizou: amiga das novidades das redes"
-git branch -M main
-git remote add origin https://github.com/SEU_USUARIO/viralizou.git
-git push -u origin main
-```
+## 🤖 Principal função
 
-## Render
+A principal função do Viralizou Agente é atuar como um assistente de novidades, ajudando o público a descobrir e acompanhar conteúdos relevantes.
 
-1. No [Render](https://dashboard.render.com), escolha **New +** e **Blueprint**.
-2. Conecte o repositório do GitHub. O arquivo `render.yaml` já descreve o serviço.
-3. Quando o Render pedir `GROQ_API_KEY`, cole a mesma chave do `.env`.
-4. Espere o deploy. O endereço público aparece no painel do serviço.
+### Funcionalidades propostas
 
-Se preferir criar o serviço na mão: **New +** → **Web Service**, runtime Python, build `pip install -r requirements.txt`, start:
+- 📰 Notícias e atualidades.
+- 🌷 Dicas de beleza e autocuidado.
+- 💗 Conteúdos de saúde e bem-estar.
+- 👗 Tendências de moda.
+- 🍰 Receitas e dicas para o dia a dia.
+- ✨ Curiosidades e assuntos em alta.
+- 📱 Conteúdos que estão viralizando na internet.
 
-```bash
-streamlit run app.py --server.port $PORT --server.address 0.0.0.0 --server.headless true
-```
+## 🎨 Identidade visual
 
-Variáveis: `GROQ_API_KEY` (secreta) e `PYTHON_VERSION=3.12.8`.
+A identidade visual do projeto foi pensada para transmitir:
+
+- Acolhimento e delicadeza.
+- Modernidade e tecnologia.
+- Feminilidade e leveza.
+- Facilidade de navegação.
+
+**Paleta visual:** rosa-claro, rosa pastel, pink e branco, acompanhados de elementos florais.
+
+## 🚀 Objetivo do projeto
+
+Criar uma experiência digital que aproxime diferentes gerações das novidades do mundo, tornando a informação mais acessível, interessante e fácil de acompanhar.
+
+## 🌐 Acesse o projeto
+
+[**Viralizou Agente — Acessar plataforma**](https://viralizou-agente.onrender.com/)
+
+## 💡 Proposta
+
+O Viralizou Agente nasceu com a ideia de transformar a maneira como as pessoas descobrem novidades: menos complicação, mais informação e tudo
