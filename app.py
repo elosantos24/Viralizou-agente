@@ -218,6 +218,7 @@ ESTILOS = """
   div[data-testid="stChatInput"] textarea {
     font-size: 1.15rem;
     color: var(--ameixa);
+    color: #FFFFFF !important; 
   }
 
   /* ---------- Botões grandes ---------- */
@@ -271,6 +272,7 @@ ESTILOS = """
 
   .cartao-texto {
     font-size: .98rem;
+    color: #7A0C46 !important; 
     line-height: 1.5;
     margin: 0 0 1rem;
   }
@@ -279,6 +281,7 @@ ESTILOS = """
     font-size: .9rem;
     line-height: 1.5;
     margin-top: 1rem;
+     color: #7A0C46 !important; 
   }
 </style>
 """
