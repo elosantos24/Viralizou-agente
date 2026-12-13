@@ -46,6 +46,16 @@ ESTILOS = """
     --ameixa: #3A0A2B;
   }
 
+
+
+
+  
+  /* Títulos das respostas do agente */
+  .stApp :is(h1, h2, h3, h4, h5, h6),
+  .stApp :is(h1, h2, h3, h4, h5, h6) span {
+    color: #A8005B !important;
+    -webkit-text-fill-color: #A8005B;
+  }
   /* Base: letra grande e contraste alto, pensado para quem enxerga pouco */
   html { font-size: 19px; }
 
@@ -63,6 +73,9 @@ ESTILOS = """
   [data-testid="stBottom"] > div {
     background: transparent;
   }
+
+    
+
 
   #MainMenu, footer { visibility: hidden; }
 
@@ -283,6 +296,11 @@ ESTILOS = """
     margin-top: 1rem;
      color: #7A0C46 !important; 
   }
+
+    .stApp :is(table, th, td),
+  .stApp :is(th, td) * {
+    color: #7A0C46 !important;
+    -webkit-text-fill-color: #7A0C46;
 </style>
 """
 
